@@ -1,32 +1,62 @@
 [
   {
-    "id": "not-stz-1796175609617-0",
+    "id": "not-stz-1796279853203-0",
+    "titulo": "126 ALUNOS PARTICIPAM DA FORMATURA DO PROERD EM",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, em parceria com a Polícia Militar do Estado de São Paulo (PM-SP), realizou nessa terça-feira, dia 1º, a cerimônia de formatura dos alunos do Programa Educacional de...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13319/126-alunos-participam-da-formatura-do-proerd-em-cruz-das-posses",
+    "categoria": "Cultura",
+    "data": "2026-12-03T06:37:33.203Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796279853203-1",
+    "titulo": "É CAMPEÃO: SERTÃOZINHO CONQUISTA LIGA",
+    "resumo": "O Sertãozinho Futsal SMEL conquistou, pela primeira vez, o título da Liga Metropolitana de Futsal 2026 ao derrotar o Serrana Futsal por 3 a 2 no segundo jogo da final, realizado nesta terça-feira, dia 1º, no Ginásio de Esportes...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13318/e-campeao-sertaozinho-conquista-liga-metropolitana-de-futsal-2026",
+    "categoria": "Cultura",
+    "data": "2026-12-03T06:37:33.203Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796279853203-2",
+    "titulo": "CEMITÉRIO MUNICIPAL PAPA PAULO VI RECEBE",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho está realizando a reforma do Cemitério Municipal Papa Paulo VI, com investimento de R$ 5,5 milhões. A obra tem prazo previsto de execução de 10 meses e contempla...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13317/cemiterio-municipal-papa-paulo-vi-recebe-investimento-de-r-55-milhoes-para-obras-de-reforma-e-modernizacao",
+    "categoria": "Cidade",
+    "data": "2026-12-03T06:37:33.203Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796279853203-3",
     "titulo": "COM ILUMINAÇÃO DE NATAL E FESTIVAL GASTRONÔMICO,",
     "resumo": "A decoração natalina de 2026 foi inaugurada nesse sábado, dia 28, em Sertãozinho, marcando o início das festividades de fim de ano no município. A agenda preparada para a temporada inclui ainda um festival gastronômico e o...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13316/com-iluminacao-de-natal-e-festival-gastronomico-sertaozinho-inicia-programacao-especial-de-fim-de-ano",
     "categoria": "Cidade",
-    "data": "2026-12-02T01:40:09.617Z",
+    "data": "2026-12-03T06:37:33.203Z",
     "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
   },
   {
-    "id": "not-stz-1796175609617-1",
+    "id": "not-stz-1796279853203-4",
     "titulo": "GOVERNO MUNICIPAL REFORÇA AÇÕES DE PREVENÇÃO E",
     "resumo": "O Governo Municipal da Estância Turística de Sertãozinho reforça a importância do combate ao trabalho infantil e da proteção dos direitos de crianças e adolescentes. Por meio da Secretaria de Assistência Social e Direitos...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13315/governo-municipal-reforca-acoes-de-prevencao-e-combate-ao-trabalho-infantil-em-sertaozinho",
     "categoria": "Cidade",
-    "data": "2026-12-02T01:40:09.617Z",
+    "data": "2026-12-03T06:37:33.203Z",
     "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
   },
   {
-    "id": "not-stz-1796175609617-2",
+    "id": "not-stz-1796279853203-5",
     "titulo": "CURSO GRATUITO DE MARKETING DIGITAL DO CENTRO",
     "resumo": "Uma nova turma concluiu, no último dia 27, o curso gratuito de Marketing Digital oferecido pelo Centro Paula Souza em parceria com o Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13314/curso-gratuito-de-marketing-digital-do-centro-paula-souza-forma-nova-turma-em-sertaozinho",
     "categoria": "Economia",
-    "data": "2026-12-02T01:40:09.617Z",
+    "data": "2026-12-03T06:37:33.203Z",
     "imagemUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&auto=format&fit=crop&q=80"
   },
   {
@@ -167,36 +197,6 @@
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13298/sertaozinho-vai-ate-serrana-para-disputar-o-primeiro-jogo-da-final-da-liga-metropolitana-de-futsal-2026",
     "categoria": "Cultura",
     "data": "2026-11-26T16:36:33.697Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795710993697-5",
-    "titulo": "CONFERÊNCIA MUNICIPAL DEBATE POLÍTICAS PÚBLICAS E",
-    "resumo": "O Conselho Municipal dos Direitos da Criança e do Adolescente (CMDCA), em parceria com o Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Assistência Social e Direitos Humanos, realizou, ontem,...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13297/conferencia-municipal-debate-politicas-publicas-e-fortalecimento-da-protecao-dos-direitos-de-criancas-e-adolescentes",
-    "categoria": "Cidade",
-    "data": "2026-11-26T16:36:33.697Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795625821682-1",
-    "titulo": "SERTÃOZINHO É VICE-CAMPEÃO ESTADUAL DA SÉRIE",
-    "resumo": "A equipe masculina de voleibol adaptado de Sertãozinho conquistou o vice-campeonato estadual da Série Prata, na categoria 68+, da Superliga da Melhor Idade. A 7ª Final Estadual da competição foi realizada entre os dias 19 e 22 de...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13294/sertaozinho-e-vice-campeao-estadual-da-serie-prata-de-voleibol-adaptado",
-    "categoria": "Cidade",
-    "data": "2026-11-25T16:57:01.682Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795625821682-2",
-    "titulo": "SERTÃOZINHO FORMALIZA FÓRUM MUNICIPAL DE",
-    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho formalizou, na manhã desta segunda-feira, dia 23, o Fórum Municipal de Prevenção e Erradicação do Trabalho Infantil e de Estímulo à Aprendizagem. A reunião aconteceu na...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13293/sertaozinho-formaliza-forum-municipal-de-prevencao-e-erradicacao-do-trabalho-infantil",
-    "categoria": "Cultura",
-    "data": "2026-11-25T16:57:01.682Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   }
 ]
