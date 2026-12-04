@@ -1,22 +1,62 @@
 [
   {
-    "id": "not-stz-1796279853203-0",
+    "id": "not-stz-1796373792620-0",
+    "titulo": "1ª CORRIDA DA CIDADE DE SERTÃOZINHO ACONTECE",
+    "resumo": "Atenção, corredores sertanezinos! Como parte das celebrações pelos 130 anos do município, acontece neste domingo, dia 6, a 1ª Corrida da Cidade de Sertãozinho, evento que une o amor pela cidade, a paixão pelo esporte e a...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13323/1-corrida-da-cidade-de-sertaozinho-acontece-neste-domingo-612",
+    "categoria": "Cidade",
+    "data": "2026-12-04T08:43:12.620Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796373792620-1",
+    "titulo": "INTERDIÇÃO NA VIA DE ACESSO OCTÁVIO VERRI E NA",
+    "resumo": "A Secretaria Municipal de Obras, Conservação e Serviços Públicos informa que, a partir das 6h desta sexta-feira, 4/12, a Via de Acesso Octávio Verri e a Avenida Marginal Antônio Teodoro dos Santos estarão totalmente interditadas...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13322/interdicao-na-via-de-acesso-octavio-verri-e-na-avenida-marginal-antonio-teodoro-dos-santos",
+    "categoria": "Cultura",
+    "data": "2026-12-04T08:43:12.620Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796373792620-2",
+    "titulo": "SERTÃOZINHO RECEBE DOIS TRICICLOS DE CARGA POR",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho recebeu, do Ministério da Integração e do Desenvolvimento Regional, dois triciclos de carga com motorização de 149 cilindradas (cc), avaliados em R$ 75.600,00. A entrega...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13321/sertaozinho-recebe-dois-triciclos-de-carga-por-meio-de-parceria-com-o-governo-federal",
+    "categoria": "Cidade",
+    "data": "2026-12-04T08:43:12.620Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796373792620-3",
+    "titulo": "CONSELHO MUNICIPAL DE POLÍTICAS CULTURAIS EMPOSSA",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho registra a posse dos novos integrantes do Conselho Municipal de Políticas Culturais (CMPC), realizada na manhã do último dia 2, no Centro de Apoio ao Turista (CAT). A...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13320/conselho-municipal-de-politicas-culturais-empossa-nova-composicao-para-o-bienio-20262028",
+    "categoria": "Cultura",
+    "data": "2026-12-04T08:43:12.620Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1796373792620-4",
     "titulo": "126 ALUNOS PARTICIPAM DA FORMATURA DO PROERD EM",
     "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, em parceria com a Polícia Militar do Estado de São Paulo (PM-SP), realizou nessa terça-feira, dia 1º, a cerimônia de formatura dos alunos do Programa Educacional de...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13319/126-alunos-participam-da-formatura-do-proerd-em-cruz-das-posses",
     "categoria": "Cultura",
-    "data": "2026-12-03T06:37:33.203Z",
+    "data": "2026-12-04T08:43:12.620Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   },
   {
-    "id": "not-stz-1796279853203-1",
+    "id": "not-stz-1796373792620-5",
     "titulo": "É CAMPEÃO: SERTÃOZINHO CONQUISTA LIGA",
     "resumo": "O Sertãozinho Futsal SMEL conquistou, pela primeira vez, o título da Liga Metropolitana de Futsal 2026 ao derrotar o Serrana Futsal por 3 a 2 no segundo jogo da final, realizado nesta terça-feira, dia 1º, no Ginásio de Esportes...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13318/e-campeao-sertaozinho-conquista-liga-metropolitana-de-futsal-2026",
     "categoria": "Cultura",
-    "data": "2026-12-03T06:37:33.203Z",
+    "data": "2026-12-04T08:43:12.620Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   },
   {
@@ -157,46 +197,6 @@
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13302/final-do-torneio-de-futsal-paulo-preto-acontece-nesta-sexta-feira-27",
     "categoria": "Cultura",
     "data": "2026-11-29T15:17:41.279Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795796529834-3",
-    "titulo": "CCI PROMOVE RODA DE CONVERSA SOBRE PREVENÇÃO A",
-    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria Municipal de Assistência Social e Direitos Humanos, realizou, no último dia 24, uma roda de conversa sobre prevenção a golpes e segurança financeira...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13301/cci-promove-roda-de-conversa-sobre-prevencao-a-golpes-e-seguranca-financeira-para-pessoas-idosas",
-    "categoria": "Policial",
-    "data": "2026-11-27T16:22:09.834Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795796529834-4",
-    "titulo": "SIPAT 2026 ABORDA SAÚDE MENTAL E SEGURANÇA NO",
-    "resumo": "Com o tema “Mentes saudáveis, ambientes seguros”, o Governo Municipal da Estância Turística de Sertãozinho realizou, nos dias 24 e 25, os encontros da Semana Interna de Prevenção de Acidentes do Trabalho (SIPAT) 2026. Promovida...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13300/sipat-2026-aborda-saude-mental-e-seguranca-no-trabalho-em-sertaozinho-e-cruz-das-posses",
-    "categoria": "Saúde",
-    "data": "2026-11-27T16:22:09.834Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795796529834-5",
-    "titulo": "FIQUE SABENDO: CAMPANHA DE PREVENÇÃO E",
-    "resumo": "A Secretaria Municipal de Saúde da Estância Turística de Sertãozinho realiza neste sábado, dia 28, o \"Dia D\" da 19ª edição da campanha Fique Sabendo, iniciativa que busca ampliar o acesso ao diagnóstico precoce e fortalecer as...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13299/fique-sabendo-campanha-de-prevencao-e-diagnostico-precoce-de-ists-comeca-neste-sabado-28",
-    "categoria": "Saúde",
-    "data": "2026-11-27T16:22:09.834Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1795710993697-4",
-    "titulo": "SERTÃOZINHO VAI ATÉ SERRANA PARA DISPUTAR O",
-    "resumo": "O Sertãozinho Futsal SMEL inicia nesta quinta-feira, dia 26, a disputa pelo título da Liga Metropolitana de Futsal 2026, contra o Serrana Futsal. O primeiro confronto será realizado no Ginásio Municipal de Serrana. Já a grande...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13298/sertaozinho-vai-ate-serrana-para-disputar-o-primeiro-jogo-da-final-da-liga-metropolitana-de-futsal-2026",
-    "categoria": "Cultura",
-    "data": "2026-11-26T16:36:33.697Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   }
 ]
