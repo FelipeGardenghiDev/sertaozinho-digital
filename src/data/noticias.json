@@ -1,5 +1,65 @@
 [
   {
+    "id": "not-stz-1797030134325-1",
+    "titulo": "SELO VERDE RECONHECE 21 EMPRESAS DE SERTÃOZINHO",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho realizou, nesta quinta-feira, dia 10, a cerimônia de entrega dos certificados do Programa Selo Verde, que reconheceu 21 empresas do município por seu compromisso com a...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13337/selo-verde-reconhece-21-empresas-de-sertaozinho-por-compromisso-com-a-responsabilidade-ambiental",
+    "categoria": "Cultura",
+    "data": "2026-12-11T23:02:14.325Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797030134325-2",
+    "titulo": "PROGRAMAÇÃO DOS 130 ANOS DE SERTÃOZINHO CONTINUA",
+    "resumo": "As comemorações do aniversário de Sertãozinho continuam com uma programação repleta de atividades para os mais diversos públicos. Shows musicais, competições esportivas, apresentações natalinas, espetáculo nos céus e muito mais...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13336/programacao-dos-130-anos-de-sertaozinho-continua-com-atracoes-musicais-esportivas-e-culturais",
+    "categoria": "Cultura",
+    "data": "2026-12-11T23:02:14.325Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797030134325-3",
+    "titulo": "AGENDA ESPORTIVA: CORRIDA, FUTEBOL E GINÁSTICA",
+    "resumo": "A programação esportiva de Sertãozinho e Cruz das Posses reúne opções de lazer para a população entre sexta-feira e segunda-feira. Entre os destaques estão os festivais de Atletismo Kids e de Ginástica Rítmica, que acontecem no...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13335/agenda-esportiva-corrida-futebol-e-ginastica-ritmica-sao-destaques-da-programacao",
+    "categoria": "Cultura",
+    "data": "2026-12-11T23:02:14.325Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797030134325-4",
+    "titulo": "EVENTO DE ADOÇÃO DE CÃES E GATOS ACONTECE NESTE",
+    "resumo": "Quem está pensando em aumentar a família com um novo companheiro terá uma oportunidade neste sábado, dia 12. O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Meio Ambiente e Agricultura,...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13334/evento-de-adocao-de-caes-e-gatos-acontece-neste-sabado-12-no-estacionamento-da-copercana",
+    "categoria": "Cultura",
+    "data": "2026-12-11T23:02:14.325Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797030134325-5",
+    "titulo": "Secretaria de Esportes e Lazer promove três",
+    "resumo": "Esportes,Lazer e Juventude Sertãozinho será palco de três finais de futebol neste fim de semana, quando vão a campo as equipes finalistas da Copa Prefeito 2026 e do torneio amador das categorias Sub-13 e Sub-15. Todas as partidas serão disputadas no...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13333/secretaria-de-esportes-e-lazer-promove-tres-finais-de-futebol-neste-fim-de-semana",
+    "categoria": "Cidade",
+    "data": "2026-12-11T23:02:14.325Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797030134324-0",
+    "titulo": "SERTÃOZINHO REALIZA NOVO MUTIRÃO DE CONSULTAS",
+    "resumo": "A Secretaria Municipal de Saúde de Sertãozinho vai realizar mais um mutirão de consultas em oftalmologia neste mês de dezembro, com mais de mil atendimentos agendados. O objetivo da ação é reduzir a fila de espera por consultas...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13338/sertaozinho-realiza-novo-mutirao-de-consultas-oftalmologicas-de-18-a-20-de-dezembro-saude-alerta-para-faltas-apos-confirmacao",
+    "categoria": "Saúde",
+    "data": "2026-12-11T23:02:14.324Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&auto=format&fit=crop&q=80"
+  },
+  {
     "id": "not-stz-1796940661804-5",
     "titulo": "BAILE HAVAIANO GRATUITO ACONTECE NO DIA 19, NO",
     "resumo": "Cultura A população de Sertãozinho está convidada a participar de mais uma noite de música e confraternização! No dia 19 de dezembro, a partir das 20h, o Centro Esportivo Mogiana recebe o tradicional Baile Havaiano, com entrada gratuita...",
@@ -8,56 +68,6 @@
     "categoria": "Cultura",
     "data": "2026-12-10T22:11:01.804Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661803-0",
-    "titulo": "SELO VERDE RECONHECE 21 EMPRESAS DE SERTÃOZINHO",
-    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho realizou, nesta quinta-feira, dia 10, a cerimônia de entrega dos certificados do Programa Selo Verde, que reconheceu 21 empresas do município por seu compromisso com a...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13337/selo-verde-reconhece-21-empresas-de-sertaozinho-por-compromisso-com-a-responsabilidade-ambiental",
-    "categoria": "Cultura",
-    "data": "2026-12-10T22:11:01.803Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661803-1",
-    "titulo": "PROGRAMAÇÃO DOS 130 ANOS DE SERTÃOZINHO CONTINUA",
-    "resumo": "As comemorações do aniversário de Sertãozinho continuam com uma programação repleta de atividades para os mais diversos públicos. Shows musicais, competições esportivas, apresentações natalinas, espetáculo nos céus e muito mais...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13336/programacao-dos-130-anos-de-sertaozinho-continua-com-atracoes-musicais-esportivas-e-culturais",
-    "categoria": "Cultura",
-    "data": "2026-12-10T22:11:01.803Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661803-2",
-    "titulo": "AGENDA ESPORTIVA: CORRIDA, FUTEBOL E GINÁSTICA",
-    "resumo": "A programação esportiva de Sertãozinho e Cruz das Posses reúne opções de lazer para a população entre sexta-feira e segunda-feira. Entre os destaques estão os festivais de Atletismo Kids e de Ginástica Rítmica, que acontecem no...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13335/agenda-esportiva-corrida-futebol-e-ginastica-ritmica-sao-destaques-da-programacao",
-    "categoria": "Cultura",
-    "data": "2026-12-10T22:11:01.803Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661803-3",
-    "titulo": "EVENTO DE ADOÇÃO DE CÃES E GATOS ACONTECE NESTE",
-    "resumo": "Quem está pensando em aumentar a família com um novo companheiro terá uma oportunidade neste sábado, dia 12. O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Meio Ambiente e Agricultura,...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13334/evento-de-adocao-de-caes-e-gatos-acontece-neste-sabado-12-no-estacionamento-da-copercana",
-    "categoria": "Cultura",
-    "data": "2026-12-10T22:11:01.803Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661803-4",
-    "titulo": "Secretaria de Esportes e Lazer promove três",
-    "resumo": "Esportes,Lazer e Juventude Sertãozinho será palco de três finais de futebol neste fim de semana, quando vão a campo as equipes finalistas da Copa Prefeito 2026 e do torneio amador das categorias Sub-13 e Sub-15. Todas as partidas serão disputadas no...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13333/secretaria-de-esportes-e-lazer-promove-tres-finais-de-futebol-neste-fim-de-semana",
-    "categoria": "Cidade",
-    "data": "2026-12-10T22:11:01.803Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
   },
   {
     "id": "not-stz-1796847310621-1",
@@ -185,16 +195,6 @@
     "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, em parceria com a Polícia Militar do Estado de São Paulo (PM-SP), realizou nessa terça-feira, dia 1º, a cerimônia de formatura dos alunos do Programa Educacional de...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13319/126-alunos-participam-da-formatura-do-proerd-em-cruz-das-posses",
-    "categoria": "Cultura",
-    "data": "2026-12-04T08:43:12.620Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796373792620-5",
-    "titulo": "É CAMPEÃO: SERTÃOZINHO CONQUISTA LIGA",
-    "resumo": "O Sertãozinho Futsal SMEL conquistou, pela primeira vez, o título da Liga Metropolitana de Futsal 2026 ao derrotar o Serrana Futsal por 3 a 2 no segundo jogo da final, realizado nesta terça-feira, dia 1º, no Ginásio de Esportes...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13318/e-campeao-sertaozinho-conquista-liga-metropolitana-de-futsal-2026",
     "categoria": "Cultura",
     "data": "2026-12-04T08:43:12.620Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
