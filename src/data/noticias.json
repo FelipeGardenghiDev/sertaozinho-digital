@@ -1,12 +1,62 @@
 [
   {
-    "id": "not-stz-1797622504303-0",
+    "id": "not-stz-1797680445208-0",
+    "titulo": "Com investimento de mais de R$ 1,8 milhão,",
+    "resumo": "Segurança Pública Dando continuidade ao trabalho de substituição das viaturas da Guarda Civil Metropolitana (GCM), o Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Segurança Pública e Mobilidade Urbana,...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13355/com-investimento-de-mais-de-r-18-milhao-sertaozinho-reforca-seguranca-publica-com-quatro-novas-viaturas-toyota-sw4",
+    "categoria": "Policial",
+    "data": "2026-12-19T11:40:45.208Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797680445208-1",
+    "titulo": "FESTIVAL DE GINÁSTICA RÍTMICA REÚNE 114 GINASTAS",
+    "resumo": "Esportes,Lazer e Juventude O Ginásio Municipal de Esportes “Pedro Ferreira dos Reis” (Docão) foi palco, no último sábado, dia 12, do Festival de Ginástica Rítmica 2026 de Sertãozinho, que reuniu 114 ginastas em uma noite marcada por talento, emoção e...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13354/festival-de-ginastica-ritmica-reune-114-ginastas-e-celebra-a-trajetoria-da-modalidade-em-sertaozinho",
+    "categoria": "Cidade",
+    "data": "2026-12-19T11:40:45.208Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797680445208-2",
+    "titulo": "GRUPO DE CONTROLE DO TABAGISMO ENCERRA O ANO",
+    "resumo": "Saúde A Secretaria Municipal de Saúde realizou na quinta-feira, dia 17, o evento de encerramento das três turmas do Grupo de Controle do Tabagismo, na UBS “Dr. Fauze Ali Mere”, no Jardim Shangri-Lá. O encontro, organizado pela...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13353/grupo-de-controle-do-tabagismo-encerra-o-ano-celebrando-conquistas-de-quem-escolheu-parar-de-fumar",
+    "categoria": "Saúde",
+    "data": "2026-12-19T11:40:45.208Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797680445208-3",
+    "titulo": "Curso gratuito de receitas natalinas do",
+    "resumo": "Desenvolvimento Econômico Com foco na qualificação profissional e no incentivo ao empreendedorismo, o curso gratuito de receitas natalinas do programa Cozinhalimento registrou 139 inscrições em Sertãozinho. A iniciativa ofereceu à população a oportunidade...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13352/curso-gratuito-de-receitas-natalinas-do-cozinhalimento-registra-139-inscritos-em-sertaozinho",
+    "categoria": "Economia",
+    "data": "2026-12-19T11:40:45.208Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797680445208-4",
+    "titulo": "AGENDA ESPORTIVA: FINAL DA COPA GOSPEL DE FUTSAL",
+    "resumo": "Esportes,Lazer e Juventude O ano está quase acabando, mas a programação esportiva de Sertãozinho segue com diversos eventos para os amantes do esporte. Teremos um jogo festivo no Estádio Municipal “Adelino Fortunato Simioni”, a rodada do torneio de futebol...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13351/agenda-esportiva-final-da-copa-gospel-de-futsal-e-o-principal-destaque-do-fim-de-semana-no-esporte",
+    "categoria": "Cidade",
+    "data": "2026-12-19T11:40:45.208Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1797680445208-5",
     "titulo": "PROGRAMAÇÃO DOS 130 ANOS DE SERTÃOZINHO SEGUE COM",
     "resumo": "A programação especial em comemoração aos 130 anos de Sertãozinho continua nesta quinta-feira, dia 17, com atrações que prometem levar música, cultura e o clima de Natal a diferentes pontos do município. A população está...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13350/programacao-dos-130-anos-de-sertaozinho-segue-com-atracoes-musicais-e-espetaculos-natalinos-ate-o-dia-23",
     "categoria": "Cultura",
-    "data": "2026-12-18T19:35:04.303Z",
+    "data": "2026-12-19T11:40:45.208Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   },
   {
@@ -147,56 +197,6 @@
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13336/programacao-dos-130-anos-de-sertaozinho-continua-com-atracoes-musicais-esportivas-e-culturais",
     "categoria": "Cultura",
     "data": "2026-12-13T21:05:30.893Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1797195930893-3",
-    "titulo": "AGENDA ESPORTIVA: CORRIDA, FUTEBOL E GINÁSTICA",
-    "resumo": "A programação esportiva de Sertãozinho e Cruz das Posses reúne opções de lazer para a população entre sexta-feira e segunda-feira. Entre os destaques estão os festivais de Atletismo Kids e de Ginástica Rítmica, que acontecem no...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13335/agenda-esportiva-corrida-futebol-e-ginastica-ritmica-sao-destaques-da-programacao",
-    "categoria": "Cultura",
-    "data": "2026-12-13T21:05:30.893Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1797195930893-4",
-    "titulo": "EVENTO DE ADOÇÃO DE CÃES E GATOS ACONTECE NESTE",
-    "resumo": "Quem está pensando em aumentar a família com um novo companheiro terá uma oportunidade neste sábado, dia 12. O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Meio Ambiente e Agricultura,...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13334/evento-de-adocao-de-caes-e-gatos-acontece-neste-sabado-12-no-estacionamento-da-copercana",
-    "categoria": "Cultura",
-    "data": "2026-12-13T21:05:30.893Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1797195930893-5",
-    "titulo": "Secretaria de Esportes e Lazer promove três",
-    "resumo": "Esportes,Lazer e Juventude Sertãozinho será palco de três finais de futebol neste fim de semana, quando vão a campo as equipes finalistas da Copa Prefeito 2026 e do torneio amador das categorias Sub-13 e Sub-15. Todas as partidas serão disputadas no...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13333/secretaria-de-esportes-e-lazer-promove-tres-finais-de-futebol-neste-fim-de-semana",
-    "categoria": "Cidade",
-    "data": "2026-12-13T21:05:30.893Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796940661804-5",
-    "titulo": "BAILE HAVAIANO GRATUITO ACONTECE NO DIA 19, NO",
-    "resumo": "Cultura A população de Sertãozinho está convidada a participar de mais uma noite de música e confraternização! No dia 19 de dezembro, a partir das 20h, o Centro Esportivo Mogiana recebe o tradicional Baile Havaiano, com entrada gratuita...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13332/baile-havaiano-gratuito-acontece-no-dia-19-no-centro-esportivo-mogiana",
-    "categoria": "Cultura",
-    "data": "2026-12-10T22:11:01.804Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1796847310621-1",
-    "titulo": "CORAL DA BANDA DA JUVENTUDE FAZ APRESENTAÇÃO",
-    "resumo": "Na próxima sexta-feira, dia 11, a partir das 19h, o Centro de Apoio ao Turista (CAT), instalado no prédio da antiga Biblioteca Municipal Antônio Furlan Júnior, recebe uma apresentação especial de Natal dos corais do Projeto Banda...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13331/coral-da-banda-da-juventude-faz-apresentacao-especial-de-natal-nas-janelas-do-cat",
-    "categoria": "Cultura",
-    "data": "2026-12-09T20:15:10.621Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
   }
 ]
