@@ -1,12 +1,62 @@
 [
   {
-    "id": "not-stz-1798399747582-4",
+    "id": "not-stz-1798473226007-0",
+    "titulo": "SERTÃOZINHO TERÁ SHOW DE FOGOS SEM ESTAMPIDO NA",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Cultura e Turismo, prepara um show de fogos de artifício sem estampido para celebrar a chegada de 2027. A tradicional queima de fogos terá início...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13360/sertaozinho-tera-show-de-fogos-sem-estampido-na-virada-do-ano",
+    "categoria": "Cultura",
+    "data": "2026-12-28T15:53:46.007Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1798473226007-1",
+    "titulo": "CONFIRA COMO FUNCIONARÃO SERVIÇOS E REPARTIÇÕES",
+    "resumo": "Natal e Ano Novo estão chegando e, além dos feriados, o Decreto Municipal nº 8.543/2026 estabelece como pontos facultativos os dias 24 e 31 de dezembro. Assim, na maior parte das repartições municipais de Sertãozinho e Cruz das...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13359/confira-como-funcionarao-servicos-e-reparticoes-municipais-no-natal-e-ano-novo",
+    "categoria": "Cidade",
+    "data": "2026-12-28T15:53:46.007Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1798473226007-2",
+    "titulo": "SERTÃOZINHO E CRUZ DAS POSSES: NATAL SOLIDÁRIO",
+    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Assistência Social e Direitos Humanos, realizou, entre os dias 15 e 19 de dezembro, mais uma edição do Natal Solidário, iniciativa que levou...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13358/sertaozinho-e-cruz-das-posses-natal-solidario-2026-contempla-cerca-de-4-mil-familias-e-distribui-4-mil-cestas-aves-natalinas-e-mais-de-37-mil-brinquedos",
+    "categoria": "Cidade",
+    "data": "2026-12-28T15:53:46.007Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1798473226007-3",
+    "titulo": "IGREJA MATRIZ RECEBE ESPETÁCULO DE PROJEÇÃO",
+    "resumo": "A Igreja Matriz Nossa Senhora Aparecida será o cenário de um espetáculo que promete surpreender a população sertanezina na noite desta terça-feira, dia 22. Integrando a programação de comemoração pelos 130 anos de Sertãozinho, a...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13357/igreja-matriz-recebe-espetaculo-de-projecao-mapeada-nesta-terca-feira-dia-22",
+    "categoria": "Cultura",
+    "data": "2026-12-28T15:53:46.007Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1798473226007-4",
+    "titulo": "ÚLTIMOS DIAS PARA VISITAR A CASINHA DO PAPAI NOEL",
+    "resumo": "Ainda dá tempo de levar as crianças para conhecer a Casinha do Papai Noel, na Praça Mané Gaiola, em Sertãozinho, e aproveitar um dos momentos mais especiais da programação de Natal da cidade. Neste ano, a casinha traz uma...",
+    "fonte": "Prefeitura de Sertãozinho",
+    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13356/ultimos-dias-para-visitar-a-casinha-do-papai-noel-na-praca-mane-gaiola",
+    "categoria": "Cidade",
+    "data": "2026-12-28T15:53:46.007Z",
+    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "not-stz-1798473226007-5",
     "titulo": "Com investimento de mais de R$ 1,8 milhão,",
     "resumo": "Segurança Pública Dando continuidade ao trabalho de substituição das viaturas da Guarda Civil Metropolitana (GCM), o Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Segurança Pública e Mobilidade Urbana,...",
     "fonte": "Prefeitura de Sertãozinho",
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13355/com-investimento-de-mais-de-r-18-milhao-sertaozinho-reforca-seguranca-publica-com-quatro-novas-viaturas-toyota-sw4",
     "categoria": "Policial",
-    "data": "2026-12-27T19:29:07.582Z",
+    "data": "2026-12-28T15:53:46.007Z",
     "imagemUrl": "https://images.unsplash.com/photo-1541888946425-d0fbb186f5f7?w=800&auto=format&fit=crop&q=80"
   },
   {
@@ -17,46 +67,6 @@
     "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13354/festival-de-ginastica-ritmica-reune-114-ginastas-e-celebra-a-trajetoria-da-modalidade-em-sertaozinho",
     "categoria": "Cidade",
     "data": "2026-12-27T19:29:07.582Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1798399747581-0",
-    "titulo": "CONFIRA COMO FUNCIONARÃO SERVIÇOS E REPARTIÇÕES",
-    "resumo": "Natal e Ano Novo estão chegando e, além dos feriados, o Decreto Municipal nº 8.543/2026 estabelece como pontos facultativos os dias 24 e 31 de dezembro. Assim, na maior parte das repartições municipais de Sertãozinho e Cruz das...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13359/confira-como-funcionarao-servicos-e-reparticoes-municipais-no-natal-e-ano-novo",
-    "categoria": "Cidade",
-    "data": "2026-12-27T19:29:07.581Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1798399747581-1",
-    "titulo": "SERTÃOZINHO E CRUZ DAS POSSES: NATAL SOLIDÁRIO",
-    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho, por meio da Secretaria de Assistência Social e Direitos Humanos, realizou, entre os dias 15 e 19 de dezembro, mais uma edição do Natal Solidário, iniciativa que levou...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13358/sertaozinho-e-cruz-das-posses-natal-solidario-2026-contempla-cerca-de-4-mil-familias-e-distribui-4-mil-cestas-aves-natalinas-e-mais-de-37-mil-brinquedos",
-    "categoria": "Cidade",
-    "data": "2026-12-27T19:29:07.581Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1798399747581-2",
-    "titulo": "IGREJA MATRIZ RECEBE ESPETÁCULO DE PROJEÇÃO",
-    "resumo": "A Igreja Matriz Nossa Senhora Aparecida será o cenário de um espetáculo que promete surpreender a população sertanezina na noite desta terça-feira, dia 22. Integrando a programação de comemoração pelos 130 anos de Sertãozinho, a...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13357/igreja-matriz-recebe-espetaculo-de-projecao-mapeada-nesta-terca-feira-dia-22",
-    "categoria": "Cultura",
-    "data": "2026-12-27T19:29:07.581Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1798399747581-3",
-    "titulo": "ÚLTIMOS DIAS PARA VISITAR A CASINHA DO PAPAI NOEL",
-    "resumo": "Ainda dá tempo de levar as crianças para conhecer a Casinha do Papai Noel, na Praça Mané Gaiola, em Sertãozinho, e aproveitar um dos momentos mais especiais da programação de Natal da cidade. Neste ano, a casinha traz uma...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13356/ultimos-dias-para-visitar-a-casinha-do-papai-noel-na-praca-mane-gaiola",
-    "categoria": "Cidade",
-    "data": "2026-12-27T19:29:07.581Z",
     "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
   },
   {
@@ -188,15 +198,5 @@
     "categoria": "Cultura",
     "data": "2026-12-15T00:59:10.359Z",
     "imagemUrl": "https://images.unsplash.com/photo-1488459716781-31db52582fe9?w=800&auto=format&fit=crop&q=80"
-  },
-  {
-    "id": "not-stz-1797296350359-3",
-    "titulo": "SERTÃOZINHO RECEBE PLANTÃO DE ATENDIMENTO DA CDHU",
-    "resumo": "O Governo Municipal da Estância Turística de Sertãozinho informa que a Companhia de Desenvolvimento Habitacional e Urbano (CDHU), vinculada à Secretaria de Desenvolvimento Urbano e Habitação do Estado de São Paulo, realiza no...",
-    "fonte": "Prefeitura de Sertãozinho",
-    "url": "https://www.sertaozinho.sp.gov.br/portal/noticias/0/3/13340/sertaozinho-recebe-plantao-de-atendimento-da-cdhu-no-dia-16-de-dezembro",
-    "categoria": "Cidade",
-    "data": "2026-12-15T00:59:10.359Z",
-    "imagemUrl": "https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800&auto=format&fit=crop&q=80"
   }
 ]
